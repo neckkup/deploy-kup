@@ -136,6 +136,7 @@ docs/ci-cd.md               ← เขียนด้วยสกิล docs-kup
 ### 6. เอกสารและรายงาน
 
 - เขียนหรืออัปเดต `docs/ci-cd.md` ตามสกิล **docs-kup** (หัวข้อ ci-cd.md ใน page-templates) และแผนผังโฟลเดอร์ใน `README.md` ที่ root
+- ถ้า repo มี `wiki/index.md` ให้ใช้ `wiki/process/ci-cd.md` แทน `docs/ci-cd.md`
 - รายงานผู้ใช้: ไฟล์ที่สร้าง/แก้, CI/CD variables ที่ต้องตั้งเอง, สิ่งที่ต้องเตรียมบนเครื่องปลายทาง (ติดตั้ง Docker ตาม OS, network, Traefik, DNS, SSH key), สิ่งที่ยังไม่ได้ทดสอบ
 - commit เฉพาะเมื่อผู้ใช้สั่ง
 
